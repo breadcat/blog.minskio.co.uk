@@ -1,7 +1,7 @@
 ---
 title: "Mysterious media, solved and unsolved"
 date: 2022-04-04T11:44:00
-lastmod: 2025-09-19T13:04:00
+lastmod: 2026-11-27T15:53:14
 tags: ["Books", "Games", "Lists", "Media", "Music", "Television"]
 
 ---
@@ -18,10 +18,10 @@ Below is a list of TV shows, movies, books and games that I remember vaugely fro
 * Girl wakes up in a white bed on a space station orbiting a planet, dragged back to bed by some dude.
 * kids gameshow, possibly CITV in the 90's in the UK. Towards the end, featured a challenge with 4 players escaping a tower with Metal briefcase split into 4 sections, depending on the position you finished depended on which dye packets in the briefcase went off so there was an amount of strategy involved. Not Jungle Run, Maybe Incredible Games, maybe Virtually Impossible
 * Man charged with looking after womans house, has to fax a report on a specific day but accidentally shreds it so begins rewriting it, 'hijinks' ensue.
-* quote - The x of latent wit shown on QI
 * Ship carrying some sort of golden loot goes through wormhole, thieves either board or are already aboard ship as well. Nothing can be done when travelling FTL. Some sci-fi action and theft occurs. Similar art style to Stargate SG-1, however with submarine style door locks.
 
 # Solved
+<!-- sort:start -->
 * **[Afrojack - Take Over Control](https://www.youtube.com/watch?v=TUoOcDGMgT4&list=RDTUoOcDGMgT4&start_radio=1)**<br />Music video from around 2015, dancing in a desert environment in a bus. Quite rocky or electronic, similar to pink
 * **[Crisis Command (2004)](https://www.themoviedb.org/tv/9417-crisis-command)**<br />tv series (bbc2, early 2000's) a table full of people are presented with a developing disaster. Only saw one episode, however it went along the lines of plane was hijacked, the team chose not to shoot it down and then it flew into the houses of parliment.
 * **[Deathwatch (2002)](https://www.themoviedb.org/movie/12576-deathwatch) / [R-Point (2004)](https://www.themoviedb.org/movie/16138)**<br />Vietnam era horror war movie, one guy is paralysed from the waist down. other soldiers mention that his legs are moving, but pulling back a blanket shows they're being eaten by rats (r-type/r2?)
@@ -35,6 +35,7 @@ Below is a list of TV shows, movies, books and games that I remember vaugely fro
 * **[Genesis II (1973)](https://www.themoviedb.org/movie/56769-genesis-ii)**<br />Guy being operated on underground, room collapses during earthquake burying him.
 * **[House on Haunted Hill (1999)](https://www.themoviedb.org/movie/11377-house-on-haunted-hill)**<br />Guy giving a tour of a rollercoaster sends a team up in a lift, which appears to fail and drop in the shaft, but it was all part of the ride
 * **[Kannathil Muthamittal (2002)](https://www.themoviedb.org/movie/40998)**<br />Bollywood, Adopted child goes on a quest to find her biological mother.
+* **[L'esprit de l'escalier](https://en.wikipedia.org/wiki/L'esprit_de_l'escalier) - Staircase wit. The x of latent wit shown on QI
 * **[Leftfield feat. Africa Bambaata - Africa Shox](https://www.youtube.com/watch?v=KvxbFWY2Hsc)**<br />music video - guy walking along made of porcelein, he somehow breaks a foot off and hobbles around but in the end falls and smashes completely.
 * **[Mission: The Roman Challenge (1997)](https://archive.org/details/mission-the-roman-challenge)**<br />Acorn computer era software, windows 95 time period. You were a roman walking around a town making bread, scraping oil and other things of the time period.
 * **[Monica Hughes - Dream Catcher (1987)](https://www.goodreads.com/book/show/608429.The_Dream_Catcher)**<br />Girl lives under a dome with psychic powers and ventures out to other domes in a post-apocalyptic world
@@ -60,3 +61,4 @@ Below is a list of TV shows, movies, books and games that I remember vaugely fro
 * **[Toolbox Murders (2004)](https://www.themoviedb.org/movie/16764)**<br />Couple move into apartment, neighbours are stalked and killed by a deformed thing. Woman solves a puzzle to enter abandoned half.
 * **[Unkle - Rabbit in Your Headlights](https://www.youtube.com/watch?v=XbByxzZ-4dI)**<br />music video - guy gets repeatedly run over by cars in an underground tunnel. at the end he stands up, about to get run over again but the car disintergrates around him like hitting a bollard.
 * **[Vampire in Brooklyn (1995)](https://www.themoviedb.org/movie/12158)**<br />Suave black vampire seduces a girl who can see into the future who predicts her own death and ends up pinned to a cross on a church.
+<!-- sort:end -->
