@@ -1,7 +1,7 @@
 ---
 title: Reading List
 layout: single
-lastmod: 2026-11-17T16:20:54
+lastmod: 2026-12-02T15:04:30
 ---
 
 I generally strive for a book per week, but this is by no means a steadfast goal. For a list of series and their status, check [the bottom of this page](#book-series).
@@ -59,6 +59,8 @@ To keep the page somewhat manageable, I've collapsed the lists by years:
 <li>Daryl Gregory - When We Were Real</li>
 <li>Denis E Taylor - The Infinite Extent</li>
 <li>Christian Ward - Event Horizon: Dark Descent</li>
+<li>Adrian Tchaikovsky - Shards of Earth</li>
+<li>Mark Cooper-Jones, Jay Foreman - This Way Up</li>
 </ul>
 </details>
 <script>document.querySelectorAll('details').forEach(details => { const ul = details.querySelector('ul'); const span = details.querySelector('summary span'); if (ul && span) { const count = ul.querySelectorAll('li').length; span.textContent = count; } });</script>
@@ -720,6 +722,7 @@ To keep the page somewhat manageable, I've collapsed the lists by years:
 <details><summary>Work in Progress</summary>
 <ul>
 <!-- sort:start -->
+<li>Adrian Tchaikovsky - The Final Architecture - 1/3</li>
 <li>Anthony Horowitz - Diamond Brothers - 1/8</li>
 <li>Becky Chambers - Monk and Robot - 1/2</li>
 <li>Douglas Adams - The Hitchhiker's Guide to the Galaxy - 1/6</li>
