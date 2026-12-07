@@ -45,4 +45,4 @@ lastmod: 2024-04-26T15:18:00
 * Wear - きる - Kiru
 * White - しろ - Shiro
 * Winter - ふゆ - Fuyu
-* Yes - はい - Hai
+* Yes - はい - Hai

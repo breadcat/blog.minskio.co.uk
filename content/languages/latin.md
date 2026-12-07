@@ -38,4 +38,4 @@ lastmod: 2024-04-26T15:18:00
 * tibi - your
 * tu - you
 * urbe - city
-* vir - man
+* vir - man

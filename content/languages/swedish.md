@@ -164,4 +164,4 @@ lastmod: 2024-04-26T15:18:00
 * vulg&auml;rt - vulgar
 * vuxna - adult
 * ytterligare - further
-* zooma - zoom
+* zooma - zoom

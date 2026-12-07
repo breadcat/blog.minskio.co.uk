@@ -26,4 +26,4 @@ lastmod: 2024-04-26T15:18:00
 * suis - am
 * tu - you (familiar, plural)
 * un (m), une (f) - a/an
-* vous - you (formal, plural)
+* vous - you (formal, plural)
