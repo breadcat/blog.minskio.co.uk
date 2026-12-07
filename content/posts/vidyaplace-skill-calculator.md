@@ -1,6 +1,6 @@
 
 ---
-title: "Vidyascape skill calculator"
+title: "Vidyaplace skill calculator"
 date: 2026-12-04T14:52:00
 tags: [ "Games", "Snippets", "Tools"]
 ---
@@ -37,7 +37,7 @@ I use the skill calculator available on [the Wiki](https://vscape.wikidot.com/) 
     </div>
     <div class="field">
       <label for="start-xp">Current XP</label>
-      <input id="start-xp" type="number" min="0" max="13034431" step="1" value="0" oninput="updateCurrentLevel()" onblur="validateLevel()">
+      <input id="start-xp" type="text" inputmode="numeric" pattern="[0-9,]*" autocomplete="off" value="0" oninput="updateCurrentLevel()" onblur="validateLevel()">
     </div>
     <div id="current-level">Current level: 1</div>
     <div class="field">
@@ -79,8 +79,11 @@ I use the skill calculator available on [the Wiki](https://vscape.wikidot.com/) 
 
     function updateCurrentLevel() {
         var field = document.getElementById("start-xp");
+        // HTML number inputs reject commas, so use a text input and strip
+        // thousands separators as the user types or pastes an XP value.
+        field.value = field.value.replace(/,/g, "");
         var xp = Number(field.value);
-        if (!Number.isFinite(xp) || field.value === "") {
+        if (!Number.isFinite(xp) || field.value.trim() === "") {
             document.getElementById("current-level").textContent = "Enter your current XP";
             return;
         }
@@ -90,6 +93,7 @@ I use the skill calculator available on [the Wiki](https://vscape.wikidot.com/) 
 
     function validateLevel() {
         var xpField = document.getElementById("start-xp");
+        xpField.value = xpField.value.replace(/,/g, "");
         var xp = Number(xpField.value);
         if (!Number.isFinite(xp) || xpField.value === "") xp = 0;
         xp = Math.max(0, Math.min(Math.floor(xp), exp_arr[99]));
@@ -5818,3 +5822,5 @@ I use the skill calculator available on [the Wiki](https://vscape.wikidot.com/) 
       calculateActions();
     });
 </script>
+
+**Edit 2026-12-07:** Support comma separators in XP values and rename page to new name
