@@ -56,7 +56,10 @@
 	</ul>
 	<ul>
 		<li>
-			{{ partial "search.html" . }}
+			<form action="https://duckduckgo.com/" method="get">
+				<input name="sites" type="hidden" value="{{ .Site.BaseURL }}">
+				<input aria-label="Search..." name="q" type="text" placeholder="Search..." >
+			</form>
 		</li>
 	</ul>
 	<ul>
