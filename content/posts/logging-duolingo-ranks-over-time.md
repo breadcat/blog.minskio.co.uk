@@ -3,7 +3,7 @@ title: Logging Duolingo ranks over time
 layout: table
 tags: [ "Languages", "Lists" ]
 date: 2022-05-03T14:58:00
-lastmod: 2026-06-07T23:55:00
+lastmod: 2026-12-06T23:55:00
 ---
 
 I was curious as to how my Duolingo streak rank would change, and what the rate of attrition would look like over time.
@@ -158,4 +158,25 @@ In the background, the data source I'm scraping is [duome.eu](https://duome.eu/)
   <tr><td>2026-05-24</td><td>23:55</td><td>2354</td><td>2354</td></tr>
   <tr><td>2026-05-31</td><td>23:55</td><td>2354</td><td>2354</td></tr>
   <tr><td>2026-06-07</td><td>23:55</td><td>2357</td><td>2357</td></tr>
+  <tr><td>2026-06-14</td><td>23:55</td><td>2358</td><td>2358</td></tr>
+  <tr><td>2026-06-21</td><td>23:55</td><td>2360</td><td>2360</td></tr>
+  <tr><td>2026-06-28</td><td>23:55</td><td>2363</td><td>2363</td></tr>
+  <tr><td>2026-07-05</td><td>23:55</td><td>2366</td><td>2366</td></tr>
+  <tr><td>2026-07-12</td><td>23:55</td><td>2366</td><td>2366</td></tr>
+  <tr><td>2026-07-19</td><td>23:55</td><td>2366</td><td>2366</td></tr>
+  <tr><td>2026-07-26</td><td>23:55</td><td>2366</td><td>2366</td></tr>
+  <tr><td>2026-08-02</td><td>23:55</td><td>2366</td><td>2366</td></tr>
+  <tr><td>2026-08-09</td><td>23:55</td><td>2368</td><td>2368</td></tr>
+  <tr><td>2026-08-16</td><td>23:55</td><td>2368</td><td>2368</td></tr>
+  <tr><td>2026-08-23</td><td>23:55</td><td>2379</td><td>2379</td></tr>
+  <tr><td>2026-08-30</td><td>23:55</td><td>2380</td><td>2380</td></tr>
+  <tr><td>2026-09-06</td><td>23:55</td><td>2381</td><td>2381</td></tr>
+  <tr><td>2026-10-18</td><td>23:55</td><td>3134</td><td></td></tr>
+  <tr><td>2026-10-25</td><td>23:55</td><td>3136</td><td></td></tr>
+  <tr><td>2026-11-01</td><td>23:55</td><td>3137</td><td></td></tr>
+  <tr><td>2026-11-08</td><td>23:55</td><td>3140</td><td></td></tr>
+  <tr><td>2026-11-15</td><td>23:55</td><td>3138</td><td></td></tr>
+  <tr><td>2026-11-22</td><td>23:55</td><td>3138</td><td></td></tr>
+  <tr><td>2026-11-29</td><td>23:55</td><td>3141</td><td></td></tr>
+  <tr><td>2026-12-06</td><td>23:55</td><td>3144</td><td></td></tr>
 </tbody></table>
