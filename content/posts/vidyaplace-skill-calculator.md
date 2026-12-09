@@ -10,7 +10,7 @@ If you've been looking over my git repos at all over the past year, you've proba
 I use the skill calculator available on [the Wiki](https://vscape.wikidot.com/) however it doesn't support partial level progress, which as you approach your final few hundred thousand XP makes it pretty useless. Here's my little edit of the existing calculator code to support raw XP input, thus solving the problem:
 <style>
   label { display: block; margin-bottom: 6px; font-weight: 600; }
-  input, select, button { box-sizing: border-box; font: inherit; }
+  input, select, button { box-sizing: border-box;}
   input, select { width: 100%; padding: 8px 10px; border: 1px solid #aaa; border-radius: 4px; background: white; }
   button { padding: 9px 22px; border: 1px solid #555; border-radius: 4px; background: #e7e7e7; cursor: pointer; }
   button:hover { background: #d8d8d8; }
@@ -21,9 +21,9 @@ I use the skill calculator available on [the Wiki](https://vscape.wikidot.com/) 
   #exp-diff { margin: 22px 0 10px; text-align: center; font-weight: 600; }
   #skill-note { margin: 10px 0; color: #555; font-size: .9rem; }
   #generated-table { overflow-x: auto; }
-  table { width: 100%; border-collapse: collapse; background: white; font-size: .92rem; }
-  th, td { border: 1px solid #555 !important; padding: 5px 8px; text-align: center; }
-  tr#header { background: #c9c9c9; font-weight: 600; }
+  table { width: 100%; border-collapse: collapse;}
+  th, td { padding: 5px 8px; }
+  tr#header { font-weight: 600; }
   @media (max-width: 600px) { body { padding: 12px 8px 30px; } .controls { padding: 16px; } table { font-size: .8rem; } th, td { padding: 5px 4px; } }
 </style>
 
