@@ -2,7 +2,7 @@
 title: Archived Television
 tags: ["Media", "Archive"]
 date: 2018-01-01T01:00:00
-lastmod: 2026-11-02T12:49:41
+lastmod: 2026-11-30T16:35:26
 ---
 <!-- sort:start articles -->
 * 11.22.63
@@ -125,6 +125,7 @@ lastmod: 2026-11-02T12:49:41
 * Loki
 * Long Way Up
 * Love, Death & Robots (4)
+* Ludwig (1)
 * Luther
 * Made For Love (1)
 * The Mandalorian
@@ -149,6 +150,7 @@ lastmod: 2026-11-02T12:49:41
 * The Outsider (1)
 * Over the Garden Wall
 * Pantheon (1)
+* Pantheon (2)
 * Paradise PD
 * Patrick Melrose
 * Peaky Blinders
