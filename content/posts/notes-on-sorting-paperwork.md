@@ -1,7 +1,7 @@
 ---
 title: "Notes on sorting Paperwork"
 date: 2020-06-23T15:29:00
-lastmod: 2020-07-01T11:12:00
+lastmod: 2026-12-12T08:57:50
 tags: ["Formats", "Guides", "Minimalism", "Notes", "Snippets", "Software", "Windows"]
 ---
 
@@ -46,7 +46,7 @@ When it comes to naming my files, I follow a few rules to help keep things organ
 
 # Duplicates
 
-If you've read my [notes on sorting pictures]() post you'll know that I try to remove duplicates, however with paperwork I don't bother de-duplicate the files for a few reasons:
+If you've read my [notes on sorting pictures](/notes-on-sorting-photos) post you'll know that I try to remove duplicates, however with paperwork I don't bother de-duplicate the files for a few reasons:
 
 - Time/bandwidth taken to download files during duplicate search
 - Scans vs identical scans vs digital copies will never be identical
